@@ -4,6 +4,16 @@ Homebrew tap for [SuperIsland](https://github.com/shobhit99/superisland) and oth
 
 ## Install
 
+### Coauthor
+
+```bash
+brew install --cask shobhit99/tap/coauthor
+```
+
+If Homebrew asks you to trust the cask, run `brew trust --cask shobhit99/tap/coauthor` and retry. Once the tap is installed, you can also use `brew install coauthor`.
+
+### SuperIsland
+
 ```bash
 brew install --cask shobhit99/tap/superisland
 ```
@@ -12,6 +22,7 @@ The tap is auto-resolved by Homebrew (`shobhit99/tap` → `github.com/shobhit99/
 
 ## Casks
 
+- [`coauthor`](Casks/coauthor.rb) — on-device writing assistant for Apple silicon Macs running macOS Sonoma or later.
 - [`superisland`](Casks/superisland.rb) — interactive island for the Mac notch. Per-arch DMGs via `on_arm` / `on_intel`.
 - [`holdmylid`](Casks/holdmylid.rb) — keeps your Mac awake for coding agents, even with the lid closed. Single universal DMG.
 - [`holdmynotes`](Casks/holdmynotes.rb) — sticky notes docked to the edge of your screen. Single universal DMG, self-updating via Sparkle.
