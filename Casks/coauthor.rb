@@ -1,6 +1,6 @@
 cask "coauthor" do
-  version "0.1.1"
-  sha256 "f52a87e567726e9634764281d907a4d44edabbe259da20f35350e22a4b44be59"
+  version "0.1.2"
+  sha256 "9649d32dac130d979e0e1c5acc0cf333cdecf418633c51966f972edd0d55b2a9"
 
   url "https://github.com/shobhit99/coauthor-releases/releases/download/v#{version}/Coauthor-#{version}.dmg"
   name "Coauthor"
