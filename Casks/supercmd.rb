@@ -7,6 +7,7 @@ cask "supercmd" do
   desc "Raycast-style command launcher"
   homepage "https://supercmd.sh/"
 
+  conflicts_with cask: "supercmd@beta"
   depends_on macos: :sequoia
 
   app "SuperCmd.app"
