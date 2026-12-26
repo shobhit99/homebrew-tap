@@ -1,6 +1,6 @@
 cask "supercmd@beta" do
-  version "2.0.4-beta.2"
-  sha256 "c639442c2ab3bf69d513974addb05507622bc13df36e5e2a01c4c53c9f634e1f"
+  version "2.0.4-beta.3"
+  sha256 "c4c0d6990f6ad133a69882c0b29d1dfdec6126e6c444ec34806fb5fc743e2815"
 
   url "https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/#{version}/SuperCmd.dmg"
   name "SuperCmd Beta"
