@@ -1,6 +1,6 @@
 cask "scmd" do
-  version "0.1.0"
-  sha256 "5b8fdb1c24a67bdc230290ead3e648d4d2ed84269a272a5278e64f03b37e83c5"
+  version "0.1.1"
+  sha256 "f793e9ba47320b3317cf062938866993e65aa2e9f06c5683e24f9c74d2389c72"
 
   url "https://github.com/shobhit99/scmd/releases/download/v#{version}/scmd.dmg"
   name "scmd"
@@ -14,7 +14,8 @@ cask "scmd" do
   app "scmd.app"
   binary "#{appdir}/scmd.app/Contents/MacOS/scmd"
 
-  # Links, snippets and notes in ~/.config/scmd are the user's own files.
+  # ~/.config/scmd can hold links, snippets and notes from 0.1.0. They are the
+  # user's own files.
   zap trash: [
     "~/Library/Caches/com.supercmd.scmd",
     "~/Library/Caches/scmd",
